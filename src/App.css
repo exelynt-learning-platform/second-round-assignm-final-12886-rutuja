@@ -7,11 +7,13 @@
   padding: 16px;
   gap: 12px;
   box-sizing: border-box;
+  background: black;
 }
 
 .chat-header h1 {
   margin: 0;
   font-size: 1.75rem;
+  color:white;
 }
 
 .chat-header p {
@@ -21,7 +23,7 @@
 
 .chat-window {
   flex: 1;
-  background: #f8fafc;
+  background: #000;
   border: 1px solid #e5e7eb;
   border-radius: 14px;
   padding: 14px;
@@ -58,13 +60,13 @@
 }
 
 .message-row.left .bubble {
-  background: #dbeafe;
-  color: #1e3a8a;
+  background: linear-gradient(45deg, #C26D75, #AB1ED6);
+  color: #fff;
 }
 
 .message-row.right .bubble {
-  background: #dcfce7;
-  color: #14532d;
+  background: #222021;
+  color: #fff;
 }
 
 .loading-row {
@@ -114,12 +116,14 @@
   border-radius: 10px;
   padding: 12px;
   font-size: 1rem;
+  background: transparent;
+  color: white;
 }
 
 .chat-form button {
   border: none;
   border-radius: 10px;
-  background: #2563eb;
+  background: #AB1ED6;
   color: #fff;
   font-weight: 600;
   padding: 0 16px;
