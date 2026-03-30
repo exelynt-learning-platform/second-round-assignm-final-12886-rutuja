@@ -1,0 +1,37 @@
+.message-row {
+  display: flex;
+  margin-bottom: 10px;
+}
+
+.message-row.left {
+  justify-content: flex-start;
+}
+
+.message-row.right {
+  justify-content: flex-end;
+}
+
+.bubble {
+  max-width: min(80%, 700px);
+  border-radius: 12px;
+  padding: 10px 12px;
+  line-height: 1.4;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.message-row.left .bubble {
+  background: linear-gradient(45deg, #C26D75, #AB1ED6);
+  color: #fff;
+}
+
+.message-row.right .bubble {
+  background: #222021;
+  color: #fff;
+}
+
+@media (max-width: 640px) {
+  .bubble {
+    max-width: 90%;
+  }
+}

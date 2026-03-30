@@ -1,0 +1,21 @@
+.chat-window {
+  flex: 1;
+  background: #000;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 14px;
+  overflow-y: auto;
+  min-height: 60vh;
+}
+
+.empty-state {
+  color: #6b7280;
+  text-align: center;
+  margin-top: 24px;
+}
+
+@media (max-width: 640px) {
+  .chat-window {
+    min-height: 65vh;
+  }
+}
