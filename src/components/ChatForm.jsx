@@ -6,7 +6,7 @@ function ChatForm({ input, setInput, onSubmit, loading }) {
       <input
         value={input}
         onChange={(e) => setInput(e.target.value)}
-        placeholder="Type your message..."
+        placeholder="What's on your mind today?"
         aria-label="Message"
         maxLength={2000}
       />
