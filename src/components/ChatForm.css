@@ -1,0 +1,29 @@
+.chat-form {
+  display: flex;
+  gap: 10px;
+}
+
+.chat-form input {
+  flex: 1;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 1rem;
+  background: transparent;
+  color: white;
+}
+
+.chat-form button {
+  border: none;
+  border-radius: 10px;
+  background: #AB1ED6;
+  color: #fff;
+  font-weight: 600;
+  padding: 0 16px;
+  cursor: pointer;
+}
+
+.chat-form button:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}

@@ -1,0 +1,10 @@
+.chat-header h1 {
+  margin: 0;
+  font-size: 1.75rem;
+  color: white;
+}
+
+.chat-header p {
+  margin: 6px 0 0;
+  color: #6b7280;
+}

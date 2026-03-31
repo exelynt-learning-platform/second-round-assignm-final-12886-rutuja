@@ -1,0 +1,17 @@
+.chat-app {
+  min-height: 100svh;
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  gap: 12px;
+  box-sizing: border-box;
+  background: black;
+}
+
+@media (max-width: 640px) {
+  .chat-app {
+    padding: 10px;
+  }
+}
